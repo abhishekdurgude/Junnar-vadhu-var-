@@ -883,6 +883,7 @@ button[type='submit']:hover, button.primary:hover {
 .hero-inner {
   position: relative;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 56px;
@@ -1011,6 +1012,10 @@ button[type='submit']:hover, button.primary:hover {
 }
 
 @media (max-width: 640px) {
+  .hero {
+    padding: 40px 16px;
+  }
+
   .hero-title-mr {
     font-size: 30px;
   }
@@ -1325,10 +1330,6 @@ button[type='submit']:hover, button.primary:hover {
 }
 
 @media (max-width: 768px) {
-  .hero-content h1 {
-    font-size: 28px;
-  }
-
   .section {
     padding: 40px 20px;
   }
@@ -1376,6 +1377,7 @@ button[type='submit']:hover, button.primary:hover {
 
 .profile-detail-thumbs {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.5rem;
   margin-top: 0.6rem;
 }
@@ -1383,6 +1385,7 @@ button[type='submit']:hover, button.primary:hover {
 .profile-detail-thumbs img {
   width: 64px;
   height: 64px;
+  flex-shrink: 0;
   border-radius: 8px;
   object-fit: cover;
   object-position: center top;
@@ -1903,6 +1906,7 @@ button[type='submit']:hover, button.primary:hover {
 
   .navbar-links a, .navbar-links button {
     font-size: 13px;
+    padding: 6px 2px;
   }
 
   .login-name {
@@ -1999,11 +2003,11 @@ button[type='submit']:hover, button.primary:hover {
 }
 
 @media (max-width: 480px) {
-  .hero-content h1 {
-    font-size: 22px;
+  .hero-title-mr {
+    font-size: 24px;
   }
 
-  .hero-content p {
+  .hero-desc {
     font-size: 14px;
   }
 
@@ -2012,12 +2016,17 @@ button[type='submit']:hover, button.primary:hover {
     margin: 6px 0;
   }
 
-  .profile-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
+  .search-form {
+    grid-template-columns: 1fr;
   }
 
   .section h2 {
     font-size: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
   }
 }
