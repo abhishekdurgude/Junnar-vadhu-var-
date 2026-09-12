@@ -81,7 +81,7 @@ export function HomePage() {
             <div className="stat-label">जुन्नर व परिसर केंद्रित</div>
           </div>
           <div className="stat-item">
-            <div className="stat-number">₹2000</div>
+            <div className="stat-number">₹600</div>
             <div className="stat-label">परवडणारी सदस्यता</div>
           </div>
         </div>
